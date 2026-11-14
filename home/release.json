@@ -1,0 +1,16 @@
+{
+  "format": "house-viewer-release/1",
+  "sourceCommit": "f5c1b3371ad1501568c6cc8a6f79479c3c3e9540",
+  "files": {
+    "assets/main-BUFS3jc7.js": "347c272845ab118263c3c88385618a9fbc99b1e50544ae5c51f5a2c10ec7a7dd",
+    "assets/main-fpyv4cNK.css": "9528da8fd6c3f3a5230f6d4df93a21441279966be41bb4d2abadef63cdb1f090",
+    "assets/play-EInJt00E.css": "b978c15986e76f6a6e1b9e1e9f980cde346f472120ccdaa53121d732d9f6f5e8",
+    "assets/play-eb3Y0xLe.js": "d4065d1ac8d3370a275e4501b20dc3d78e6722a3489cce950b870c58eaad2ba1",
+    "assets/rapier-B9LFmugn.js": "e0767f810318061efc6491463053c7f9036e537eedf4d6aa41a3e8511f6f6c4e",
+    "assets/render-CF9mZjYc.js": "404a16769c5c855f4fd67c6db9edeb6c224093a79885e7f57bb0e7543531f1d7",
+    "house.json": "f8ed82058417134a83458907efe768a99dbfd6ffd5d1db0f5265354e2a3367c7",
+    "index.html": "a23f56ea90f32ece57ecd6cd5f693c16f1474de00aa0620ec6f0eda01955c9d0",
+    "model.glb.gz": "be56171bee2543206358c7004b284e92c6d472a8b18b41aeafc4c864896c4494",
+    "play.html": "8af68c3d35386b993574f34b60c5a498d9eb59711db15fe2f68a8265c69bae09"
+  }
+}
