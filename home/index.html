@@ -5,9 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="icon" href="data:," />
     <title>3D Model Anything</title>
-    <script type="module" crossorigin src="/home/assets/main-B0HDhnmN.js"></script>
-    <link rel="modulepreload" crossorigin href="/home/assets/render-BSCwC7Tb.js">
-    <link rel="stylesheet" crossorigin href="/home/assets/main-fpyv4cNK.css">
+    <script type="module" crossorigin src="/home/assets/main-RlUYOnHZ.js"></script>
+    <link rel="modulepreload" crossorigin href="/home/assets/render-B3L70CT0.js">
+    <link rel="stylesheet" crossorigin href="/home/assets/main-rxokwt9h.css">
   </head>
   <body>
     <header class="viewer-topbar">
@@ -25,10 +25,12 @@
           <h2>View</h2>
           <div class="buttons mode-grid" data-group="mode" aria-label="Viewing mode">
             <button data-mode="orbit" class="active" aria-pressed="true">Dollhouse</button>
+            <button data-mode="fly" aria-pressed="false">Fly</button>
             <button data-mode="layout" aria-pressed="false">Measure &amp; discuss</button>
             <button data-mode="knolling" aria-pressed="false">Knolling</button>
             <button data-mode="walk" aria-pressed="false">Walk around</button>
           </div>
+          <p class="help" data-for="fly" hidden></p>
         </section>
         <section class="control-section source-section">
           <h2>Source</h2>
@@ -65,7 +67,7 @@
         </section>
         <div class="sidebar-footer">
           <button class="play-link" title="Walk around and grab / throw things (physics)">Enter playground <span aria-hidden="true">↗</span></button>
-          <p class="help" data-for="orbit">Drag to orbit · Scroll to zoom<br>Right-drag / two fingers to pan<br>Double-click to focus</p>
+          <p class="help" data-for="orbit">WASD to move · Shift for speed<br>Drag to aim · Scroll to zoom<br>Right-drag / two fingers to pan<br>Double-click to focus</p>
           <p class="help" data-for="layout" hidden>Drag to pan · Scroll to zoom<br>Choose a room or measurement tool</p>
           <p class="help" data-for="walk" hidden></p>
         </div>
